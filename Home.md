@@ -36,7 +36,7 @@ That's where the fun begins!
 
 A few things worth keeping in mind:
 
-- **New here?** Perhaps you should first read Readme carefully, and then start with Getting Started. It will help you get the project up and running in no time.
+- **New here?** Perhaps you should first read [Readme](https://github.com/SKlight-Liang/FreeAPI#readme) carefully, and then start with Getting Started. It will help you get the project up and running in no time.
 - **Love architecture diagrams?** Architecture Overview is your next stop.
 - **Something went wrong?** Troubleshooting might save you some time.
 - **Found something interesting?** Contributions and feedback are always welcome!

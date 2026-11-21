@@ -1,11 +1,8 @@
 # Architecture — Meet the Brain
 
-> <br>
 > Ever wondered what happens behind the scenes when you send a request to FreeAPI?
 >
 > Well, there's quite a journey involved. Let's take a look!
-> <br>
-> 
 
 FreeAPI acts as a bridge between browser-based AI services and local applications. It accepts OpenAI-style requests, communicates with the underlying web service, and reconstructs the results into structured responses that your applications can consume.
 

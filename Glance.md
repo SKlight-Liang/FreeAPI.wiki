@@ -33,8 +33,6 @@ FreeAPI isn't just a thin wrapper around a web interface. There's quite a bit ha
   </div>
 </div>
 
-<br>
-
 <div style="border: 2px solid #D0BFFF; border-radius: 10px; overflow: hidden;">
   <div style="display: flex;">
     <div style="width: 7px; background-color: #D0BFFF; flex-shrink: 0;"></div>
@@ -47,8 +45,6 @@ FreeAPI isn't just a thin wrapper around a web interface. There's quite a bit ha
   </div>
 </div>
 
-<br>
-
 <div style="border: 2px solid #D0BFFF; border-radius: 10px; overflow: hidden;">
   <div style="display: flex;">
     <div style="width: 7px; background-color: #D0BFFF; flex-shrink: 0;"></div>
@@ -60,8 +56,6 @@ FreeAPI isn't just a thin wrapper around a web interface. There's quite a bit ha
     </div>
   </div>
 </div>
-
-<br>
 
 <div style="border: 2px solid #D0BFFF; border-radius: 10px; overflow: hidden;">
   <div style="display: flex;">

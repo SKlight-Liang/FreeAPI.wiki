@@ -7,13 +7,17 @@
 ### Introduction
 
 - [Take a Glance](Glance)
+- [Installation](GettingStarted)
 
 ### UNDER THE HOOD
 
 - [Architecture](Architecture)
-- [Capabilities](Capabilities)
+    - [Browser Workflow](BrowserWorkflow)
+    - [Request Workflow](RequestWorkflow)
 
 ### SUPPORT
+
+- [FAQ](FAQ)
 
 ---
 
