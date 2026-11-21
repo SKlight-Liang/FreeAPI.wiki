@@ -18,31 +18,62 @@ Whether you're building something new, experimenting with AI workflows, or simpl
 
 FreeAPI isn't just a thin wrapper around a web interface. There's quite a bit happening behind the scenes!
 
-> [!EXAMPLE] Two Ways to Connect
->
-> Not everyone wants to interact with an AI service in the same way. FreeAPI provides two execution workflows:
-> - **Browser Workflow** — Let Chromium and Playwright handle interactions with the web-based AI interface.
-> - **Direct HTTP Workflow** — Communicate through authenticated HTTP requests without automating the chat page for every message.
->
-> Different approaches, different trade-offs, one familiar goal.
+<div style="border: 2px solid #D0BFFF; border-radius: 10px; overflow: hidden;">
+  <div style="display: flex;">
+    <div style="width: 7px; background-color: #D0BFFF; flex-shrink: 0;"></div>
+    <div style="padding: 12px 16px; flex: 1;">
+      <strong style="font-size: 18px;">Two Ways to Connect</strong>
+      <p style="margin: 6px 0 0;">
+        Not everyone wants to interact with an AI service in the same way. FreeAPI provides two execution workflows:
 
-> [!EXAMPLE] Streaming & Reconstructed
->
-> AI responses don't always arrive as neat, complete messages.
-> 
-> FreeAPI processes Server-Sent Events (SSE), reconstructing incremental updates into coherent responses. This includes reasoning content, response text, tool information, and other available metadata.
+- **Browser Workflow** — Let Chromium and Playwright handle interactions with the web-based AI interface.
+- **Direct HTTP Workflow** — Communicate through authenticated HTTP requests without automating the chat page for every message.
+      </p>
+    </div>
+  </div>
+</div>
 
-> [!EXAMPLE] More Than Just Text
->
-> Modern AI services can do much more than generate text.
->
-> FreeAPI provides mechanisms to interpret additional information exposed by the underlying service, including tool calls, search results, references, and attachment-related data.
+<br>
 
-> [!EXAMPLE] A Familiar API Experience
->
-> FreeAPI aims to make web-based AI services easier to integrate into existing applications through OpenAI-style request and response structures.
->
-> Less time adapting your application to a completely different interface, more time experimenting with what you can build.
+<div style="border: 2px solid #D0BFFF; border-radius: 10px; overflow: hidden;">
+  <div style="display: flex;">
+    <div style="width: 7px; background-color: #D0BFFF; flex-shrink: 0;"></div>
+    <div style="padding: 12px 16px; flex: 1;">
+      <strong style="font-size: 18px;">Streaming & Reconstructed</strong>
+      <p style="margin: 6px 0 0;">
+        AI responses don't always arrive as neat, complete messages. FreeAPI processes Server-Sent Events (SSE), reconstructing incremental updates into coherent responses. This includes reasoning content, response text, tool information, and other available metadata.
+      </p>
+    </div>
+  </div>
+</div>
+
+<br>
+
+<div style="border: 2px solid #D0BFFF; border-radius: 10px; overflow: hidden;">
+  <div style="display: flex;">
+    <div style="width: 7px; background-color: #D0BFFF; flex-shrink: 0;"></div>
+    <div style="padding: 12px 16px; flex: 1;">
+      <strong style="font-size: 18px;">More Than Just Text</strong>
+      <p style="margin: 6px 0 0;">
+        Modern AI services can do much more than generate text. FreeAPI provides mechanisms to interpret additional information exposed by the underlying service, including tool calls, search results, references, and attachment-related data.
+      </p>
+    </div>
+  </div>
+</div>
+
+<br>
+
+<div style="border: 2px solid #D0BFFF; border-radius: 10px; overflow: hidden;">
+  <div style="display: flex;">
+    <div style="width: 7px; background-color: #D0BFFF; flex-shrink: 0;"></div>
+    <div style="padding: 12px 16px; flex: 1;">
+      <strong style="font-size: 18px;">A Familiar API Experience</strong>
+      <p style="margin: 6px 0 0;">
+        FreeAPI aims to make web-based AI services easier to integrate into existing applications through OpenAI-style request and response structures. Less time adapting your application to a completely different interface, more time experimenting with what you can build.
+      </p>
+    </div>
+  </div>
+</div>
 
 ## A Peek Behind the Scenes
 
